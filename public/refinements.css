@@ -1,0 +1,68 @@
+/* Bounded refinements: horizontal brand, typography, and team presentation. */
+.site-header,.site-header.scrolled,.light-page .site-header{border:0;box-shadow:none}
+.site-header .brand{width:164px;height:auto;display:flex;align-items:center}
+.header-horizontal-logo{display:block;width:100%;height:auto;aspect-ratio:2016/664;overflow:visible}
+.header-horizontal-logo svg{display:block;width:100%;height:auto;aspect-ratio:2016/664;overflow:hidden;transform:none}
+h1,h2,.stage-name,.original-process-links a{letter-spacing:.014em;word-spacing:-.055em;font-kerning:normal}
+.fig-hero-copy h1{letter-spacing:.014em;word-spacing:-.055em}
+.original-footer-lead h2{letter-spacing:-.01em;word-spacing:0}
+.member h3,.member-role,.member-id{letter-spacing:.01em;word-spacing:0}
+.team-section{background:#050505;color:#fbf3ea;border-top:1px solid #fbf3ea18;border-bottom:1px solid #fbf3ea18;padding-block:clamp(75px,7vw,135px)}
+.team-section .content{width:76%;max-width:1460px}
+.team-section .content .section-heading{gap:60px;align-items:end;margin-bottom:55px}
+.team-section .content h2{line-height:1.23}
+.team-section .content .team-intro p{color:#fbf3ea;font-size:16px}
+.team-section em{color:#fbf3ea}
+.team-section .eyebrow{color:#fbf3ea}
+.team-section .reveal,.js .team-section .reveal{opacity:1;transform:none;transition:none;animation:none}
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,55px);align-items:stretch;max-width:none}
+.member.member-card{position:relative;background:#050505;border:1px solid #fbf3ea29;min-width:0;overflow:hidden;border-radius:20px;transition:none}
+.member-card.no-photo{min-height:290px;display:flex;align-items:center}
+.member-card.no-photo::after{content:none}
+.member.member-leader{border-color:#fbf3ea45;background:#050505}
+.member-info{position:relative;padding:38px 27px 35px;width:100%;z-index:1}
+.member-topline{min-height:27px;display:flex;align-items:center;margin-bottom:33px}
+.member-overline{font-size:12px;letter-spacing:.16em;color:color-mix(in srgb, var(--cream) 80%, var(--black))}
+.leader-label{display:inline-block;border:1px solid #fbf3ea55;border-radius:999px;color:#fbf3ea;letter-spacing:.1em;font-size:12px;line-height:1.5;padding:6px 14px;background:transparent}
+.team-section .member h3{font-family:BeVietnam,Arial,sans-serif;font-weight:500;font-size:clamp(19px,1.4vw,25px);line-height:1.6;letter-spacing:.005em;word-spacing:0;margin:0;color:#fbf3ea}
+.team-section .member-role{font-size:14px;color:#fbf3ea;margin:9px 0 25px;line-height:1.7;opacity:1}
+.team-section .member-leader .member-role{color:#fbf3ea}
+.team-section .member-id{font-size:14px;color:#fbf3ea;line-height:1.7;margin:0;opacity:1}
+.member-id span{font-size:12px;letter-spacing:.07em;color:color-mix(in srgb, var(--cream) 80%, var(--black));margin-right:9px}
+.member-card .member-portrait,.member-card:nth-child(2) .member-portrait,.member-card:nth-child(3) .member-portrait{border:0;border-radius:0;aspect-ratio:3/3.6;background:#050505;filter:none}
+.member-card .member-portrait img,.member-card:hover .member-portrait img{filter:none;object-fit:cover;transform:none;transition:none}
+.member-card.has-photo .member-info{padding-top:27px}
+.member-card.has-photo .member-topline{margin-bottom:17px}
+.member-card:hover{border-color:#fbf3ea29}
+.member-card.member-leader:hover{border-color:#fbf3ea45}
+@media(max-width:1100px){.team-section .content{width:84%}.team-grid{gap:20px}.member-info{padding-inline:23px}.team-section .member h3{font-size:19px}.member-card.no-photo{min-height:275px}.desktop-nav{gap:clamp(22px,3vw,45px)}}
+@media(max-width:760px){.site-header .brand{width:134px;height:auto}.team-section .content{width:calc(100% - 48px)}.team-section .content .section-heading{margin-bottom:40px}.team-grid{grid-template-columns:1fr;gap:22px;max-width:440px}.member-card.no-photo{min-height:240px}.member-info{padding:32px 29px}.member-topline{margin-bottom:23px}.team-section .member h3{font-size:22px}.team-section .member-role{margin-bottom:20px}.original-footer-bottom{flex-wrap:wrap;gap:12px 15px}.original-footer-bottom p{max-width:100%;flex:1 1 100%}}
+
+/* Editorial title over the supplied TVC, without changing the logo artwork. */
+.film-scene{position:relative;isolation:isolate;aspect-ratio:16/9;min-height:0;height:auto;max-height:none;overflow:hidden;background:#050505}
+.home-film .film-scene video{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:center;opacity:1;filter:none}
+.film-hero-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(5,5,5,.72),rgba(5,5,5,.38) 27%,rgba(5,5,5,.08) 52%,transparent 72%)}
+.film-hero-copy{position:absolute;left:var(--gutter);top:50%;transform:translateY(-50%);z-index:1;max-width:46%}
+.film-location{display:flex;align-items:center;gap:12px;margin:0 0 24px;font-size:12px;line-height:1.7;letter-spacing:.18em;color:#fbf3ea}
+.film-location span{display:block;width:30px;height:1px;background:#fbf3ea80}
+.film-hero-title{font-family:SacLanh,serif;font-size:clamp(112px,11.6vw,205px);line-height:.93;letter-spacing:.005em;word-spacing:0;font-weight:400;color:#fbf3ea;margin:0}
+.film-hero-title>span{display:block}
+.film-hero-title .film-title-offset{margin-left:.43em;margin-top:.07em;color:#f4e0c6}
+.film-hero-note{font-size:clamp(16px,1.06vw,18px);line-height:1.75;color:#fbf3ea;letter-spacing:0;margin:24px 0 0;max-width:360px}
+@media(max-width:760px){.film-scene{aspect-ratio:16/9;min-height:0;height:auto;max-height:none}.home-film .film-scene video{object-position:center}.film-hero-shade{background:linear-gradient(90deg,#050505bb,#05050566 50%,#05050511),linear-gradient(0deg,#05050555,transparent 65%)}.film-hero-copy{left:24px;right:24px;max-width:none;top:50%}.film-location{font-size:12px;letter-spacing:.1em;margin-bottom:8px;gap:8px}.film-location span{width:16px}.film-hero-title{font-size:clamp(48px,13vw,98px)}.film-hero-note{font-size:clamp(12px,1.9vw,16px);line-height:1.5;max-width:64%;margin-top:10px}.film-hero-note br{display:none}.film-tools{justify-content:space-between}}
+@media(max-width:380px){.film-hero-title{font-size:48px}.film-hero-note{max-width:68%}}
+
+/* Compact navigation shares the footer's original weaving artwork. */
+.mobile-nav-pattern{display:none}
+@media(max-width:760px){
+ .mobile-nav{background:var(--black);isolation:isolate;padding:100px var(--gutter) max(30px,env(safe-area-inset-bottom));gap:clamp(8px,1.4svh,16px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
+ .mobile-nav-pattern{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;transform:scaleX(-1);opacity:.25;z-index:-2;pointer-events:none}
+ .mobile-nav::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,var(--black),rgba(5,5,5,.6) 48%,rgba(5,5,5,.1))}
+ #mobile-nav>a,#mobile-nav>a.active{position:relative;color:#fbf3ea;font-size:clamp(28px,4.7svh,42px);line-height:1.15;padding:5px 0;width:fit-content}
+ #mobile-nav>p{position:relative;margin-top:20px;flex-shrink:0}
+ .menu-open .site-header{background:var(--black);backdrop-filter:none}
+}
+
+/* Canonical palette; menu white and its existing tagline are explicit exceptions. */
+:root{--black:#050505;--green:#0a4427;--cream:#fbf3ea;--sand:#f4e0c6;--gold:var(--sand);--ink:var(--black)}
+@media(max-width:760px){#mobile-nav>a,#mobile-nav>a.active{color:#fff}#mobile-nav>p{color:#dac3a0}}

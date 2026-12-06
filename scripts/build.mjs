@@ -1,0 +1,12 @@
+import {cpSync,copyFileSync,mkdirSync,rmSync,readFileSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+rmSync('dist',{recursive:true,force:true});
+mkdirSync('dist',{recursive:true});
+cpSync('public','dist',{recursive:true,filter:source=>!source.endsWith('/mobile-check.html')});
+copyFileSync('site-shell.html','dist/index.html');
+const media=JSON.parse(readFileSync('media/manifest.json','utf8'));
+const video=Buffer.concat(media.parts.map(part=>readFileSync(`media/${part}`)));
+if(video.length!==media.bytes||createHash('sha256').update(video).digest('hex')!==media.sha256)throw new Error('TVC integrity check failed');
+writeFileSync(`dist/assets/${media.file}`,video);
+writeFileSync('dist/.nojekyll','');
+console.log('Built Sắc Lãnh presentation in dist/ (no application server or dependencies).');
