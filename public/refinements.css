@@ -48,8 +48,8 @@ h1,h2,.stage-name,.original-process-links a{letter-spacing:.014em;word-spacing:-
 .film-hero-title{font-family:SacLanh,serif;font-size:clamp(112px,11.6vw,205px);line-height:.93;letter-spacing:.005em;word-spacing:0;font-weight:400;color:#fbf3ea;margin:0}
 .film-hero-title>span{display:block}
 .film-hero-title .film-title-offset{margin-left:.43em;margin-top:.07em;color:#f4e0c6}
-.film-hero-note{font-size:clamp(16px,1.06vw,18px);line-height:1.75;color:#fbf3ea;letter-spacing:0;margin:24px 0 0;max-width:360px}
-@media(max-width:760px){.film-scene{aspect-ratio:16/9;min-height:0;height:auto;max-height:none}.home-film .film-scene video{object-position:center}.film-hero-shade{background:linear-gradient(90deg,#050505bb,#05050566 50%,#05050511),linear-gradient(0deg,#05050555,transparent 65%)}.film-hero-copy{left:24px;right:24px;max-width:none;top:50%}.film-location{font-size:12px;letter-spacing:.1em;margin-bottom:8px;gap:8px}.film-location span{width:16px}.film-hero-title{font-size:clamp(48px,13vw,98px)}.film-hero-note{font-size:clamp(12px,1.9vw,16px);line-height:1.5;max-width:64%;margin-top:10px}.film-hero-note br{display:none}.film-tools{justify-content:space-between}}
+.film-hero-note{font-size:clamp(16px,1.06vw,18px);line-height:1.75;color:#fbf3ea;letter-spacing:0;margin:24px 0 0;max-width:360px;text-wrap:pretty}
+@media(max-width:760px){.film-scene{aspect-ratio:16/9;min-height:0;height:auto;max-height:none}.home-film .film-scene video{object-position:center}.film-hero-shade{background:linear-gradient(90deg,#050505bb,#05050566 50%,#05050511),linear-gradient(0deg,#05050555,transparent 65%)}.film-hero-copy{left:24px;right:24px;max-width:none;top:50%}.film-location{font-size:12px;letter-spacing:.1em;margin-bottom:8px;gap:8px}.film-location span{width:16px}.film-hero-title{font-size:clamp(48px,13vw,98px)}.film-hero-note{font-size:clamp(12px,1.9vw,16px);line-height:1.5;max-width:64%;margin-top:10px;text-wrap:balance}.film-hero-note br{display:none}.film-tools{justify-content:space-between}}
 @media(max-width:380px){.film-hero-title{font-size:48px}.film-hero-note{max-width:68%}}
 
 /* Compact navigation shares the footer's original weaving artwork. */
