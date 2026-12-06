@@ -74,3 +74,9 @@ h1,h2,.stage-name,.original-process-links a{letter-spacing:.014em;word-spacing:-
  .detail-middle-copy{position:relative;z-index:1;padding-top:24px}
  .detail-middle-copy h2{line-height:1.4;letter-spacing:.02em;word-spacing:0}
 }
+
+/* Crop and zoom the field photo uniformly on phones; never stretch its pixels. */
+@media(max-width:760px){
+ .home-field .crop-plane{transform:scale(1.28);transform-origin:right bottom}
+ .home-field .crop-plane img{width:100%!important;height:100%!important;left:0!important;top:0!important;object-fit:cover;object-position:right bottom}
+}
